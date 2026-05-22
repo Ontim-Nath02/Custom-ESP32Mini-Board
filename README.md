@@ -21,10 +21,13 @@ This PCB includes USB Type-C power input, onboard 3.3V regulation, reset & boot 
 <img width="522" height="771" alt="PCB_Editor" src="https://github.com/user-attachments/assets/275ef8d1-02aa-4796-a7c7-43bbab8e27e5" />
 
 # PCB Layout
-Front: <img width="496" height="696" alt="PCB_Front" src="https://github.com/user-attachments/assets/bcd90a0b-171b-41cc-aa28-530785aadfa2" />
-Back: <img width="508" height="695" alt="PCB_Back" src="https://github.com/user-attachments/assets/f01dd58c-eded-4efc-8c53-7888f1e07695" />
+Front: 
+<img width="496" height="696" alt="PCB_Front" src="https://github.com/user-attachments/assets/bcd90a0b-171b-41cc-aa28-530785aadfa2" />
 
-#⚡ Power Section
+Back: 
+<img width="508" height="695" alt="PCB_Back" src="https://github.com/user-attachments/assets/f01dd58c-eded-4efc-8c53-7888f1e07695" />
+
+# ⚡Power Section
 The board is powered through a USB Type-C connector.
 A 3.3V LDO regulator converts the 5V input into stable 3.3V required for the ESP32 module.
 
